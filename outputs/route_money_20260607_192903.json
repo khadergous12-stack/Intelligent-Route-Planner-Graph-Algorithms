@@ -1,0 +1,25 @@
+{
+  "source": "N0_0",
+  "destination": "N4_4",
+  "objective": "money",
+  "path": [
+    "N0_0",
+    "N0_1",
+    "N0_2",
+    "N0_3",
+    "N0_4",
+    "N1_4",
+    "N2_4",
+    "N3_4",
+    "N4_4"
+  ],
+  "hops": 8,
+  "distance_m": 2400.0,
+  "distance_km": 2.4,
+  "time_sec": 231.4,
+  "time_readable": "3.9 min",
+  "tolls": 0,
+  "primary_roads": 0,
+  "residential_roads": 8,
+  "optimized_cost": 0.0
+}
